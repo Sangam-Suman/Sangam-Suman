@@ -9,7 +9,7 @@ I build AI agents and tools that solve real problems, mostly for India: health, 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
 -->
 [![X](https://img.shields.io/badge/X-@SangamSuman15-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/SangamSuman15)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/Sangam-Suman/Sangam_Portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sangam-suman.github.io/Sangam_Portfolio/)
 ![Open to work](https://img.shields.io/badge/Open_to-AI_Engineer_roles-2EA44F?style=for-the-badge)
 
 </div>
